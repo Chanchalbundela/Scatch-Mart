@@ -1,5 +1,6 @@
 # Scatch Mart Documentation
 
+Deployment Link:-https://scatch-mart-1yju-nks98di7v-chanchals-projects-5c977ccd.vercel.app/
 ## Introduction
 Scatch Mart is a full-stack e-commerce platform built using the MERN stack. It provides a seamless online shopping experience, allowing users to browse, add to cart, and purchase products. Admins can manage the product catalog and user database. The UI is responsive and user-friendly, ensuring accessibility across all devices.
 
